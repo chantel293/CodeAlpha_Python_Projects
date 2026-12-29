@@ -1,0 +1,8 @@
+hello
+how are you
+helo
+what's your name?
+tell me about quantum physics
+/help
+/export txt
+bye

@@ -1,0 +1,5 @@
+Team contacts (all addresses are fictional)
+Ama: ama.mensah@example.com, backup <ama.m@example.org>
+Kojo wrote from kojo+work@example.edu.gh.
+Duplicate with different case: AMA.MENSAH@EXAMPLE.COM
+Not emails: kojo@, @example.com, user@localhost, a..b@example.com
